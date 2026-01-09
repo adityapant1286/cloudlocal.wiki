@@ -2,9 +2,9 @@
 
 CloudLocal is a lightweight, high-performance mock of core AWS services designed for local development and CI/CD pipelines. Unlike heavier alternatives, CloudLocal is built for engineers who value speed and system resources.
 
-Near-Instant Boot: Services are ready in milliseconds, not minutes.
+**Near-Instant Boot:** Services are ready in milliseconds, not minutes.
 
-Low Footprint: Engineered in Go to ensure minimal CPU and RAM usage, leaving plenty of overhead for your actual IDE and applications.
+**Low Footprint:** Engineered in Go to ensure minimal CPU and RAM usage, leaving plenty of overhead for your actual IDE and applications.
 
 
 
@@ -12,15 +12,15 @@ Low Footprint: Engineered in Go to ensure minimal CPU and RAM usage, leaving ple
 
 A high-performance NoSQL database mock that allows you to model data without the overhead of a real AWS connection.
 
-Create & Manage: Easily spin up tables and define primary keys (Partition/Sort) via the Dashboard.
+**Create & Manage:** Easily spin up tables and define partition and sort keys via the Dashboard.
 
-Data Explorer: Browse and edit items in real-time with a clean, tabular interface.
+**Data Explorer:** Browse and edit items in real-time with a clean, tabular interface.
 
-KMS Integration: Supports transparent encryption/decryption of attributes.
+**KMS Integration:** Supports transparent encryption/decryption of attributes.
 
-Example: Use the dashboard to manually insert a Car record to test the flow.
+**Example:** Use the dashboard to manually insert a Car record to test the flow.
 
-Screenshot: Shows the Table view with the 'Add Item' modal open, highlighting the JSON attribute editor.
+Screenshot:Shows the Table view with the 'Add Item' modal open, highlighting the JSON attribute editor.
 
 
 ## 📦 S3 Bucket Explorer
