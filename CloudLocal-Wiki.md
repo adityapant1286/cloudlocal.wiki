@@ -21,6 +21,28 @@ A high-performance NoSQL database mock that allows you to model data without the
 **Example:** Use the dashboard to manually insert a Car record to test the flow.
 
 Screenshot:Shows the Table view with the 'Add Item' modal open, highlighting the JSON attribute editor.
+### > Add Item:
+1. Select a table from tables list
+2. Click '+ Create Item' button to open new item view
+3. Enter data in json format having partition key (and sort key). The dashboard automatically parses JSON to and from DynamoDb format.
+4. Save item
+<img width="608" height="432" alt="addItem" src="https://github.com/user-attachments/assets/c9879d62-3079-4bf1-b57c-9f41764844cb" />
+
+
+### > List Items:
+1. Select a table from tables list
+2. Available record items will be displayed on the table view
+<img width="1400" height="330" alt="listItems" src="https://github.com/user-attachments/assets/83bd762d-d8a2-4d9a-a40d-8b3dbd51ad16" />
+
+### > Column details:
+1. In some cases, the length of the contents of a column larger, so they will be truncated. In such case, clicking on the cell opens a details view.
+<img width="516" height="293" alt="cellDetails" src="https://github.com/user-attachments/assets/d8f3eb56-cc51-405e-9346-9b834392084d" />
+
+### > Filter records and Actions
+1. Select column and comparison operator, then enter value to be filtered.
+2. Select desired action for clone, edit and delete record.
+3. Optionally live data loading can be enabled by Live switch. Data will be polled on every 10 seconds
+<img width="990" height="273" alt="filters" src="https://github.com/user-attachments/assets/047cb59e-9825-4b51-af19-5041191880a0" />
 
 
 ## 📦 S3 Bucket Explorer
