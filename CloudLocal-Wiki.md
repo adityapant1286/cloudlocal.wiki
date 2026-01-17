@@ -26,23 +26,22 @@ Screenshot:Shows the Table view with the 'Add Item' modal open, highlighting the
 2. Click `+ Create Item` button to open new item view
 3. Enter data in json format having partition key (and sort key). The dashboard automatically parses JSON to and from DynamoDb format.
 4. Save item
-<img width="558" height="382" alt="addItem" src="https://github.com/user-attachments/assets/c9879d62-3079-4bf1-b57c-9f41764844cb" />
-
+<img width="420" height="350" alt="addItem" src="https://github.com/user-attachments/assets/c9879d62-3079-4bf1-b57c-9f41764844cb" />
 
 ### > List Items:
 1. Select a table from tables list
 2. Available record items will be displayed on the table view
-<img width="1400" height="310" alt="listItems" src="https://github.com/user-attachments/assets/83bd762d-d8a2-4d9a-a40d-8b3dbd51ad16" />
+<img width="1400" height="210" alt="listItems" src="https://github.com/user-attachments/assets/83bd762d-d8a2-4d9a-a40d-8b3dbd51ad16" />
 
 ### > Column details:
 1. In some cases, the length of the contents of a column larger, so they will be truncated. In such case, clicking on the cell opens a details view.
-<img width="500" height="277" alt="cellDetails" src="https://github.com/user-attachments/assets/d8f3eb56-cc51-405e-9346-9b834392084d" />
+<img width="420" height="257" alt="cellDetails" src="https://github.com/user-attachments/assets/d8f3eb56-cc51-405e-9346-9b834392084d" />
 
 ### > Filter records and Actions
 1. Select column and comparison operator, then enter value to be filtered.
 2. Select desired action for clone, edit and delete record.
 3. Optionally live data loading can be enabled by Live switch. Data will be polled on every 10 seconds
-<img width="990" height="273" alt="filters" src="https://github.com/user-attachments/assets/047cb59e-9825-4b51-af19-5041191880a0" />
+<img width="990" height="243" alt="filters" src="https://github.com/user-attachments/assets/047cb59e-9825-4b51-af19-5041191880a0" />
 
 
 ## 📦 S3 Bucket Explorer
@@ -63,19 +62,19 @@ Screenshot: Displays the two-pane S3 explorer with a list of buckets on the left
 1. Select s3 from sidebar menu. If present, all existing s3 buckets will be listed in a list view.
 2. Click `Create` button to create a new s3 bucket.
 3. Enter the bucket name in the input box based on AWS S3 bucket naming guidelines.
-<img width="417" height="257" alt="createBucket" src="https://github.com/user-attachments/assets/592c2ea9-2e14-4f1b-9309-2ab965e12c62" />
+<img width="350" height="237" alt="createBucket" src="https://github.com/user-attachments/assets/592c2ea9-2e14-4f1b-9309-2ab965e12c62" />
 
 ### > Upload s3 Object
 1. Click `Upload File` button to open a pop up.
 2. Enter object key name.
 3. Enter object contents, either text or base64 of an image.
 4. Click `Upload Object`.
-<img width="457" height="387" alt="uploadObject" src="https://github.com/user-attachments/assets/1cbcefc5-0e1c-4a3d-89b0-caa510bc79d1" />
+<img width="407" height="367" alt="uploadObject" src="https://github.com/user-attachments/assets/1cbcefc5-0e1c-4a3d-89b0-caa510bc79d1" />
 
 ### > List s3 Buckets and Objects
 1. Select an s3 bucket from list view.
 2. All the objects associated with the bucket will be loaded in a table view.
-<img width="1400" height="223" alt="s3ListObjects" src="https://github.com/user-attachments/assets/c5f4d6c5-6b43-4a9c-bf0f-1c8aa55d3d40" />
+<img width="1420" height="170" alt="s3ListObjects" src="https://github.com/user-attachments/assets/c5f4d6c5-6b43-4a9c-bf0f-1c8aa55d3d40" />
 
 
 ## ✉️ SQS Message Explorer
