@@ -91,6 +91,26 @@ Example: Paste a JSON event into the "Send Message" box to test how your Lambda 
 
 Screenshot: The SQS workspace showing a list of polled messages with their unique IDs and JSON bodies.
 
+### > Create SQS Queue
+1. Select sqs from sidebar menu. If present, all existing sqs queues will be listed in a list view.
+2. Click `Create` button to create a new sqs queue.
+3. Enter the queue name in the input box based on AWS SQS queue naming guidelines.
+<img width="350" height="200" alt="createQueue" src="https://github.com/user-attachments/assets/4842da35-d3b8-4c0c-bc07-ebfbdf4742a1" />
+
+### > Send SQS Message
+1. Select the desired queue.
+2. Enter message body in the text area.
+3. Click `Send to Queue` button
+<img width="980" height="280" alt="draftSqsMessage" src="https://github.com/user-attachments/assets/ec70bcf5-585d-4a72-865a-c8f4af9bbbaa" />
+
+### > Peek Messages in a Queue
+1. Select the desired queue.
+2. Click `Poll Messages` button
+<img width="980" height="350" alt="pollMessages" src="https://github.com/user-attachments/assets/5f0fac8b-bac0-4d02-9d15-c0ec69e1053f" />
+
+
+
+
 ## 🔐 Secrets Manager & KMS
 
 Securely store sensitive configuration data and manage cryptographic keys locally.
